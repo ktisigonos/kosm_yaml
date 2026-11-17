@@ -1,0 +1,22 @@
+.{
+    .name = .kosm_yaml,
+    .version = "0.0.0",
+    .fingerprint = 0x2928417055eb8bd3, // Changing this has security and trust implications.
+    .minimum_zig_version = "0.17.0",
+    .dependencies = .{
+        .kosm = .{
+            .url = "git+https://git.nnstdios.com/ktisigonos/kosm?ref=master#deb5cf90bf39a5a56383cae87741a63e188a31c5",
+            .hash = "kosm-0.0.0-YCShstdKDADrhGiFLCoGqCNCw5TX_OTNjGr5dAG1t6vz",
+        },
+        .tree_sitter_yaml = .{
+            .url = "git+https://github.com/tree-sitter-grammars/tree-sitter-yaml?ref=v0.7.2#7708026449bed86239b1cd5bce6e3c34dbca6415",
+            .hash = "N-V-__8AAKAZHQAzJI0VPpVIr_ghroKVLgcuo19vFT5dXs3H",
+        },
+    },
+    .paths = .{
+        "build.zig",
+        "build.zig.zon",
+        "root.zig",
+        "README.md",
+    },
+}
