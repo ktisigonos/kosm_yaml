@@ -17,3 +17,27 @@ try file.set("corner_r", self.corner_r);
 - Strings and colors are written double-quoted, since a bare `#` starts a comment; lists and
   tables are written in flow style. Booleans are `true` and `false`.
 - Only edits: the adapter does not generate files or insert missing keys.
+
+# ☦
+
+```
+   Ὤ
+ Ὁ   Ν
+Ι̅Ϲ̅ │ Χ̅Ϲ̅
+───┼───
+ΝΙ │ ΚΑ
+   ☦
+```
+
+Εἰς δόξαν τοῦ Θεοῦ<br>
+*To the glory of God*
+
+Τῇ Ὑπεραγίᾳ Θεοτόκῳ δόξα<br>
+*Glory to the Most Holy Theotokos*
+
+Δόξα τῷ Θεῷ πάντων ἕνεκεν<br>
+*Glory to God for all things*
+
+ΑΜΗΝ
+
+☦
